@@ -1,16 +1,17 @@
-## Hi there 👋
+# Привет! 👋 Я Шамиль
 
-<!--
-**ahmedov362/ahmedov362** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🐍 Python разработчик из Каспийска, Дагестан
 
-Here are some ideas to get you started:
+## 🚀 Мои проекты:
+- 🤖 [ШамильБот](https://github.com/ahmedov362/shamil-bot) — Telegram-бот с Gemini AI
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠 Технологии:
+![Python](https://img.shields.io/badge/Python-blue?logo=python&logoColor=white)
+![Telegram](https://img.shields.io/badge/Telegram-Bot-green?logo=telegram)
+![SQL](https://img.shields.io/badge/SQLite-blue?logo=sqlite)
+
+## 📊 Статистика:
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=ahmedov362&show_icons=true&theme=dark)
+
+## 🎯 Цель:
+Создавать ИИ 🧠
