@@ -1,6 +1,6 @@
 # Привет! 👋 Я Шамиль
 
-🐍 Python разработчик из Каспийска, Дагестан
+🐍 Python разработчик. 
 
 ## 🚀 Мои проекты:
 - 🤖 [ШамильБот](https://github.com/ahmedov362/shamil-bot) — Telegram-бот с Gemini AI
