@@ -2,7 +2,8 @@
 
 🐍 Python разработчик. 
 
-## 🚀 Мои проекты:
+### 🚀 Мои проекты
+- 🦜 [Kakapo](https://github.com/ahmedov362/Kakapo)** — консольный ИИ-агент для Linux с поддержкой локальных моделей (Ollama), облачного Groq API, рендером графиков в терминале и аналитикой YouTube.
 - 🤖 [ШамильБот](https://github.com/ahmedov362/shamil-bot) — Telegram-бот с Gemini AI
 
 ## 🛠 Технологии:
